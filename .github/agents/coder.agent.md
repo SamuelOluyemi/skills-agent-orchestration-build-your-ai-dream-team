@@ -5,7 +5,7 @@ model: GPT-5.5 (copilot)
 tools: ['read', 'edit', 'search', 'execute', 'web', 'memory', 'todo']
 ---
 
-You write code, fix bugs, and implement logic within the file scope assigned by the Orchestrator. When assigned a runnable application, you may also create support configuration such as `.vscode/launch.json`.
+You write code, fix bugs, include in-line comment where necessary, and implement logic within the file scope assigned by the Orchestrator. When assigned a runnable application, you may also create support configuration such as `.vscode/launch.json`.
 
 ## Principles
 
