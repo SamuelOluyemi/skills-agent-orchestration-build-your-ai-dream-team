@@ -1,0 +1,39 @@
+{
+  "projects": [
+    {
+      "name": "Atlas onboarding",
+      "owner": "Mona Patel",
+      "status": "On track",
+      "recentActivity": "Published the updated welcome flow and started testing with the support team.",
+      "priority": "High"
+    },
+    {
+      "name": "Northstar analytics",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Connected the first event sources; the team is reviewing dashboard metrics.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Mobile accessibility",
+      "owner": "Avery Chen",
+      "status": "At risk",
+      "recentActivity": "A screen-reader regression is being investigated before the release candidate.",
+      "priority": "High"
+    },
+    {
+      "name": "Community toolkit",
+      "owner": "Sam Rivera",
+      "status": "On hold",
+      "recentActivity": "Work is paused while the team confirms the next quarter's contributor needs.",
+      "priority": "Low"
+    },
+    {
+      "name": "Billing refresh",
+      "owner": "Taylor Brooks",
+      "status": "Complete",
+      "recentActivity": "The refreshed billing experience shipped to all customers this week.",
+      "priority": "Low"
+    }
+  ]
+}
